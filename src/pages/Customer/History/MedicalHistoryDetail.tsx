@@ -64,6 +64,9 @@ function getStatusClassName(status: string): string {
   if (normalizedStatus.includes("complete")) {
     return "border-border bg-muted text-muted-foreground";
   }
+  if (normalizedStatus === "in progress") {
+    return "border-in-progress/20 bg-in-progress/10 text-in-progress";
+  }
   if (normalizedStatus.includes("check")) {
     return "border-accent bg-accent text-accent-foreground";
   }
@@ -225,12 +228,12 @@ const MedicalHistoryDetail = () => {
         icon: UserRound,
       },
       {
-        label: "Veterinarian",
+        label: "Vet",
         value: appointment.veterinarian_name,
         icon: Stethoscope,
       },
       {
-        label: "Appointment date",
+        label: "Date",
         value: formatAppointmentDate(appointment.appointment_date),
         icon: CalendarDays,
       },
