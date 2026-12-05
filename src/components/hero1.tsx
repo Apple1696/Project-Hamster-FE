@@ -45,7 +45,7 @@ const defaultProps: Hero1Props = {
   description:
     "Ensure your hamsters stay healthy with our expert care tips and guidance.",
   buttons: {
-    primary: { text: "Get started", url: "#" },
+    primary: { text: "Get started", url: "/medical-checkup" },
     secondary: { text: "Learn more", url: "#" },
   },
   image: {

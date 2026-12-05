@@ -37,6 +37,9 @@ function getStatusClassName(status: string): string {
   if (normalizedStatus.includes("complete")) {
     return "border-border bg-muted text-muted-foreground";
   }
+  if (normalizedStatus === "in progress") {
+    return "border-in-progress/20 bg-in-progress/10 text-in-progress";
+  }
   if (normalizedStatus.includes("check")) {
     return "border-accent bg-accent text-accent-foreground";
   }
@@ -63,7 +66,7 @@ function AppointmentCard({
         <div className="min-w-0">
           <p className="flex items-center gap-1.5 text-xs font-medium text-muted-foreground">
             <CalendarDays aria-hidden="true" className="size-3.5 text-primary" />
-            Appointment date
+            Date
           </p>
           <p className="mt-1 truncate text-sm font-semibold text-foreground">
             {formatAppointmentDate(appointment.appointment_date)}

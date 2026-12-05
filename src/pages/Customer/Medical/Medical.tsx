@@ -483,7 +483,7 @@ const Medical = () => {
                 {selectedHamster && (
                   <div className="flex justify-end">
                     <Button onClick={continueToTimeSlots}>
-                      Continue to time slots
+                      Continue
                       <ChevronRight aria-hidden="true" />
                     </Button>
                   </div>
@@ -653,11 +653,11 @@ const Medical = () => {
                     onClick={() => setStep(0)}
                   >
                     <ChevronLeft aria-hidden="true" />
-                    Back to hamster
+                    Back 
                   </Button>
                   {selectedSlot && selectedVeterinarian && (
                     <Button onClick={() => setStep(2)}>
-                      Continue to confirmation
+                      Continue
                       <ChevronRight aria-hidden="true" />
                     </Button>
                   )}
@@ -771,7 +771,7 @@ const Medical = () => {
                     onClick={continueToTimeSlots}
                   >
                     <ChevronLeft aria-hidden="true" />
-                    Back to time slots
+                    Back
                   </Button>
                   <Button disabled={isBooking} onClick={confirmAppointment}>
                     {isBooking ? "Booking..." : "Confirm appointment"}

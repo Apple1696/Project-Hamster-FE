@@ -33,6 +33,7 @@
     --color-secondary: var(--secondary);
     --color-primary-foreground: var(--primary-foreground);
     --color-primary: var(--primary);
+    --color-in-progress: var(--in-progress);
     --color-popover-foreground: var(--popover-foreground);
     --color-popover: var(--popover);
     --color-card-foreground: var(--card-foreground);
@@ -109,6 +110,8 @@
   --shadow-lg: 0px 0px 3px 1px oklch(0.0000 0.0000 0.0000 / 0.03), 0px 4px 6px 0px oklch(0.0000 0.0000 0.0000 / 0.03);
   --shadow-xl: 0px 0px 3px 1px oklch(0.0000 0.0000 0.0000 / 0.03), 0px 8px 10px 0px oklch(0.0000 0.0000 0.0000 / 0.03);
   --shadow-2xl: 0px 0px 3px 1px oklch(0.0000 0.0000 0.0000 / 0.07);
+  --in-progress: oklch(77.271% 0.1392 114.739);
+
 }
 
 .dark {

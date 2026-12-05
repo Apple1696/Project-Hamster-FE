@@ -43,6 +43,9 @@ function getStatusClassName(status: string): string {
   if (normalizedStatus.includes("cancel")) {
     return "border-destructive/20 bg-destructive/10 text-destructive";
   }
+  if (normalizedStatus === "in progress") {
+    return "border-in-progress/20 bg-in-progress/10 text-in-progress";
+  }
   if (normalizedStatus.includes("complete")) {
     return "border-border bg-muted text-muted-foreground";
   }
